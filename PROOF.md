@@ -2,7 +2,7 @@
 
 **署名：** Chain.Ren · 独立研究
 
-**版本：** [proof-v1.0.0](https://github.com/Asakitan/oeis-a290377/releases/tag/proof-v1.0.0) · 2026-11-27（Australia/Sydney）
+**版本：** [proof-v1.0.1](https://github.com/Asakitan/oeis-a290377/releases/tag/proof-v1.0.1) · 2026-11-27（Australia/Sydney）
 
 OpenAI Codex 实质参与了推导、写作和复核程序编制。
 
